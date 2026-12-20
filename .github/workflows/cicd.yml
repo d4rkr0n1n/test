@@ -9,7 +9,7 @@ jobs:
     name: "Create Release"
     permissions:
       contents: write
-    uses: d4rkr0n1n/actions/.github/workflows/create-release.yml@v0.1.0
+    uses: d4rkr0n1n/actions/.github/workflows/create-release.yml@v0.1.1
 
     
   
